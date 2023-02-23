@@ -1,22 +1,3 @@
-<img src="https://github.com/PearlLabTeam/PearlClaim/blob/main/images/smallers-logo.png" width=1100 height=800>
+<img src="https://github.com/PearlLabTeam/PearlClaim/blob/main/images/smallers-logo.png" width=600 height=500>
 
-# Introduction
-### Welcome to the PearlClaim wiki. To get started, please select the category you are interested in. For our Spanish-speaking users, we also offer a version of [this](spanishversion) wiki in Spanish.
-
-## Table of Contents
-
-[**Installation**]() step-by-step instructions for installing PearlClaim.
-
-[**Configuration**]() instructions for configuring your first claim.
-
-[**Claim Configuration**]() configuration instructions for administrators.
-
-[**Language Modification**]() modify the language file.
-
-[**GUI Modification**]() modify the GUI's appareance.
-
-[**Commands and Permissions**]() lists all the commands and permissions.
-
-[**Extra Permissions**]() extra permission nodes that can be used by players.
-
-[**API Usage**]() Not ready yet...
+**Welcome to the PearlLab Wiki. Here, you will find comprehensive information on how to install and configure our plugin, as well as access to relevant files and API usage. Before diving into the technical aspects of the plugin, we would like to provide some insight into what PearlClaim is all about. PearlClaim is a Spigot plugin developed by the PearlLab Team, designed to enable land claiming functionality on Minecraft servers. Boasting a range of advanced features, including in-game editors to eliminate the need for file modification, PearlClaim allows you to customize your claims, including size, backpacks, upgrade cost, upgrade limits, and more. We constantly strive to improve our plugin, and welcome all feedback and criticism. Should you have any suggestions or comments, please do not hesitate to contact us on our Discord server.**
