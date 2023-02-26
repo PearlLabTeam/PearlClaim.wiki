@@ -9,5 +9,22 @@
 # Selection Outline _(button 1)_
 ![image](https://user-images.githubusercontent.com/125222015/221393979-23a00ec2-45bc-46a8-ab73-6ad293b85db0.png)
 <br>
-The **"Selection Outline"** feature is an option that, when activated, provides players with a visual aid in the form of a box made of particles that surrounds the land they wish to claim. This box moves with the player's movements until they have made their decision about which area to claim. This feature is extremely helpful as it allows for a preview of the terrain that will belong to the player upon completion of the claim. Currently, the boldness of the particles is set to a fixed value, but in a future version, users will be able to customize this feature with options such as color and animation. If you find that this option is causing performance issues on your server, you can easily toggle it by selecting this item.
+The **"Selection Outline"** feature is an option that, when activated, provides players with a visual aid in the form of a box made of particles that surrounds the land they wish to claim. This box moves with the player's movements until they have made their decision about which area to claim. This feature is extremely helpful as it allows for a preview of the terrain that will belong to the player upon completion of the claim. Currently, the boldness of the particles is set to a fixed value, but in a future version, users will be able to customize this feature with options such as color and animation. 
+<br>
 
+**_If you find that this option is causing performance issues on your server, you can easily toggle it by clicking this button._**
+<br><br><br>
+
+# Default Claims _(button 2)_
+![image](https://user-images.githubusercontent.com/125222015/221394343-f32b0b6c-ea1d-4e50-954f-083c78e4d125.png)
+<br>
+In this section, we will elaborate on the **"Default Claims"** configuration button and its functionality. When creating claim presets and configuring them, as you will learn in a subsequent section of this wiki, you have the option to set them as default. This setting is significant because when a player joins the server for the first time after installing PearlClaim, the plugin will automatically retrieve the player's data and save the claims you designated as default to their data. As a result, the player will be able to utilize them immediately upon joining. Although the button's purpose may seem perplexing at first, we hope that this explanation clarifies its utility. 
+<br>
+
+**_Similar to the preceding section, this option can be conveniently toggled on or off with a mere click on the designated button._**
+<br><br><br>
+
+# Respect WorldGuard _(button 3)_
+![image](https://user-images.githubusercontent.com/125222015/221394649-0ff08ecd-312d-48c2-a37e-df9cf30e30c9.png)
+<br>
+The button labeled **"Respect WorldGuard"** reflects its intended function, which is to ensure that our plugin, PearlClaim, acknowledges and upholds WorldGuard regions. With this feature enabled, players will be unable to claim land that is in proximity to or within a WorldGuard region. PearlClaim has been designed with compatibility in mind, featuring an algorithm of its own to detect any overlaps between the selection being made and any WorldGuard regions. In order to prevent the creation of claims that overlap with these regions, it is highly recommended to enable this option.
