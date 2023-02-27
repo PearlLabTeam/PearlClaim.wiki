@@ -1,5 +1,4 @@
-* [English Wiki]
-  * [Home](Home)
-  * [English Wiki](Getting-Started)
-    * [Installation](Installation)
-    * [Configurations](Admin-Configuration)
+* [English Wiki] (Home)
+  * [Installation](Installation)
+  * [Configurations](Admin-Configuration)
+* [Spanish Wiki] (Home)
