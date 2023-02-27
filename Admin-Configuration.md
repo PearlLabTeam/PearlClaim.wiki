@@ -46,6 +46,23 @@ This button, **"Claim Storage"**, is a unique addition to the claims system and 
 ![image](https://user-images.githubusercontent.com/125222015/221479491-7607d95b-a204-461a-aa1e-e66667c4ae32.png)
 
 <br>
-The Claims Preset Editor button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section]() in our wiki.
-<br>
+
+The **"Claims Preset Editor"**, button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section]() in our wiki.
 <br><br><br>
+
+# Black Listed Worlds _(button 6)_
+![image](https://user-images.githubusercontent.com/125222015/221480971-b90fa404-ae5f-474c-9feb-cf0d1a92303b.png)
+<br>
+
+The "Black Listed Worlds" button is a feature that enables you to select or deselect which worlds are allowed for land claiming, and which ones are not. This feature is particularly important to prevent the creation of claims in areas such as spawn points or arenas. For detailed information on this feature, please visit its dedicated section named [Black Listed Worlds]() in another section of the wiki.
+<br><br><br>
+
+# Language _(button 8)_
+![image](https://user-images.githubusercontent.com/125222015/221481703-6cfc9518-99d1-4b21-b1c2-5b02c26c426a.png)
+![image](https://user-images.githubusercontent.com/125222015/221481828-7b7317a9-7763-4e26-9c27-2c19134a21b3.png)
+
+<br>
+
+This section allows you to switch between supported languages with a single click. Currently, we support English and Spanish, but we have plans to support additional languages in future versions. To switch between English and Spanish, simply click on the button, and you will see the language toggle accordingly.
+<br><br><br>
+
