@@ -28,3 +28,24 @@ In this section, we will elaborate on the **"Default Claims"** configuration but
 ![image](https://user-images.githubusercontent.com/125222015/221394649-0ff08ecd-312d-48c2-a37e-df9cf30e30c9.png)
 <br>
 The button labeled **"Respect WorldGuard"** reflects its intended function, which is to ensure that our plugin, PearlClaim, acknowledges and upholds WorldGuard regions. With this feature enabled, players will be unable to claim land that is in proximity to or within a WorldGuard region. PearlClaim has been designed with compatibility in mind, featuring an algorithm of its own to detect any overlaps between the selection being made and any WorldGuard regions. In order to prevent the creation of claims that overlap with these regions, it is highly recommended to enable this option.
+<br>
+
+**_Similar to the preceding section, this option can be conveniently toggled on or off with a mere click on the designated button._**
+<br><br><br>
+
+# Claim Storage _(button 4)_
+![image](https://user-images.githubusercontent.com/125222015/221478135-b0bb7b12-c580-4b14-8423-2f4484fa536c.png)
+<br>
+This button, **"Claim Storage"**, is a unique addition to the claims system and sets it apart from other land claiming plugins. The storage functionality can be enabled or disabled at any time, and is explained in greater detail in a subsequent section of this wiki. If this feature is turned off by clicking the button, users on the server will be unable to access their storages, without affecting any stored data. The data will still be saved and loaded as usual, but users will not be able to open any storage or the storage GUI.
+<br>
+
+**_Similar to the preceding section, this option can be conveniently toggled on or off with a mere click on the designated button._**
+<br><br><br>
+
+# Claims Preset Editor _(button 5)_
+![image](https://user-images.githubusercontent.com/125222015/221479491-7607d95b-a204-461a-aa1e-e66667c4ae32.png)
+
+<br>
+The Claims Preset Editor button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section]() in our wiki.
+<br>
+<br><br><br>
