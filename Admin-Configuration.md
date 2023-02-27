@@ -43,7 +43,7 @@ This button, **"Claim Storage"**, is a unique addition to the claims system and 
 <br><br><br>
 
 # Claims Preset Editor _(button 5)_
-![image](https://user-images.githubusercontent.com/125222015/221479491-7607d95b-a204-461a-aa1e-e66667c4ae32.png)
+![image](https://user-images.githubusercontent.com/125222015/221482256-07d37b5f-8a25-47a3-ad6b-674e577dc5b3.png)
 
 <br>
 
