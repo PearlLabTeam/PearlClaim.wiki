@@ -47,7 +47,7 @@ This button, **"Claim Storage"**, is a unique addition to the claims system and 
 
 <br>
 
-The **"Claims Preset Editor"**, button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section]() in our wiki.
+The **"Claims Preset Editor"**, button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor) in our wiki.
 <br><br><br>
 
 # Black Listed Worlds _(button 6)_
