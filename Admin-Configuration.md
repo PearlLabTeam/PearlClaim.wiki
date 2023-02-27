@@ -43,8 +43,7 @@ This button, **"Claim Storage"**, is a unique addition to the claims system and 
 <br><br><br>
 
 # Claims Preset Editor _(button 5)_
-![image](https://user-images.githubusercontent.com/125222015/221482256-07d37b5f-8a25-47a3-ad6b-674e577dc5b3.png)
-
+![image](https://user-images.githubusercontent.com/125222015/221482336-393b92c3-ca80-49de-8829-c4a58623ff9b.png)
 <br>
 
 The **"Claims Preset Editor"**, button is a powerful tool that allows you to create and customize claim presets to your liking. Once clicked, you will be directed to a comprehensive editor GUI where you can modify all aspects of the preset. It is important to note that a Claim Preset is not a claim itself, but rather a set of rules and configurations that will be applied to a claim. You can give this preset to a player, who can then use it to create their own claim and have full control over it. For more information about the Claims Preset Editor, please refer to the dedicated [section](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor) in our wiki.
