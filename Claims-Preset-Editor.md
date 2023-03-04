@@ -24,5 +24,4 @@ To provide a concrete example, we have prepared a claim preset called "vip+" to 
 
 # Configuring a Claim Preset 
 ![image](https://user-images.githubusercontent.com/125222015/221761300-d1da7037-81ed-4319-a7d1-6e1018a9e2a7.png)
-
-## Default Claim
+_**Given the numerous elements present within this GUI, we have opted to avoid crowding all of them onto a single page. Instead, we have taken the approach of creating a dedicated page for each individual element. Above this text, you may observe a preview of the menu in question. You can find these categories on the right side of this page under "Claim Preset Editor"**_
