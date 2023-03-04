@@ -42,3 +42,7 @@ It is important to note that the default content for a storage is optional, and 
 # Deleting a Storage
 
 If, for any reason, you wish to remove a created storage, you can do so by right-clicking on the target storage. Please note that if you delete a storage, it will not be deleted from any claims that have already been created with this preset. This is because the created claim has already been generated and has copied all the values from your preset, and some users may have already added content to their storage. If you disagree with this policy and would like to have an option to delete the storage from already created claims, please [**contact us**](http://discord.pearllab.team) and express your opinion so that we can consider adding this option in future updates.
+
+<br><br><br><br><br><br>
+# Storage GUI Preview
+
