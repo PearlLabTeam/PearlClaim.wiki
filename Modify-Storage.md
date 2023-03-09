@@ -1,6 +1,4 @@
 **The Modify Storage button is among the most prominent features that we have incorporated into PearlClaim. We are confident that this feature will capture your attention. This button allows you to create one or more virtual inventories, each with a size of your choosing. Additionally, it enables you to preset content into the inventories. This means that you can set items such as a kit, for instance, into the inventories. Once the player receives and creates this claim, they will be able to open the specified storage, and a copy of the preset content will be present.**
-
-**Furthermore, this option allows you to design a custom GUI per preset. You can create a different storage GUI for each preset with the size, title, buttons, and button functions of your choosing. You can even modify a button's appearance and data, such as the display name and lore, with just a few clicks. However, we understand that this feature may be somewhat complicated to comprehend. As such, we will provide a step-by-step review of the process in this section.**
 <br><br><br><br><br><br>
 
 # Creating a Storage
