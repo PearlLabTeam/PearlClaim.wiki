@@ -16,6 +16,12 @@ Moving on to the next step, it involves assigning a title of your preference to 
 
 # GUI Preview
 The next step in the process involves selecting the desired items and configuring them as buttons for the GUI. It is important to note that this step pertains solely to the preview, and not the functionality of the GUI. This option grants the user the freedom to create a preview that meets their specific requirements. To illustrate, we will demonstrate the creation of a Rainbow GUI for the display items, and select player heads with vault skin as the storage options. Additionally, the GUI will feature a button to exit the inventory, as well as another button that returns the user to the claim's GUI.
+
 ![image](https://user-images.githubusercontent.com/125222015/223926259-c9e8b9a6-6b9c-41af-ab9d-a437affab3ed.png)
+![image](https://user-images.githubusercontent.com/125222015/224195403-79c7d1ee-0407-4e31-9322-ce4d10b57349.png)
 
+After generating the GUI preview, the subsequent step involves selecting the desired functionality. To achieve this, simply close the inventory, which will trigger the claim preset menu to appear again.
+<br><br><br><br><br><br>
 
+# GUI Function
+The following step is crucial as it defines the underlying behavior of the GUI. It enables you to specify the actions to be performed upon certain clicks in the inventory. Upon clicking the 'GUI Function' button, a duplicate of the GUI preview will be displayed, but its content cannot be modified. Instead, clicking on it prompts the user to perform various actions.
