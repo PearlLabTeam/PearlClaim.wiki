@@ -53,6 +53,21 @@ If you do not have access to an Item Editor plugin, don't worry - we have a solu
 <br>
 **The first slot should show a copy of what the item currently looks like.**
 <br><br>
+
 ### Changing the Display Name
 
-![Imgur](https://imgur.com/q2K1jTp)
+![Imgur](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGZkZWEyMzlmY2M4N2M1MjRjMmNiMzVhM2YxNzBiNTNkNWZlZTJmYiZjdD1n/pK00vcw8jEmoTPcQHG/giphy-downsized-large.gif)
+
+### Adding a Line
+To insert a new line in an item's lore, you can navigate the available lines by left-clicking and choosing the desired location for the new line. Similarly, you can move upwards by right-clicking. To add the new line, simply hold down the shift key and left-click. This will prompt a text input field where you can type in the desired content for the new line.
+
+![addLine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjUzOWU3ZWUzN2Q2MDE5ZTExMzI4MzBlMGY5YjA0N2MzMDAzOTE2OCZjdD1n/diioIeTf6dBlEMccKN/giphy.gif)
+
+### Remove a Line
+To remove a line from the item's lore, simply navigate through the line you want to remove by left-clicking to go up and right-clicking to go down. To delete the line, hold shift and left-click.
+
+![removeLine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDM5NzAwMmFhZmZmZjJlMDMwZDdlMjkwYTg4M2ZmNGVhMDQ0NWM1ZiZjdD1n/XIVXah3y8uwEslK9hq/giphy.gif)
+
+### Edit Line
+To modify an existing line in the item's lore, simply navigate to the desired line by left-clicking to move upwards or right-clicking to move downwards. Once you have located the line you wish to edit, hold down the shift key and left-click to enter edit mode and make the desired changes.
+![editLine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTBjMGE1NmQ4ZTdjNGFiZTdjMjQzNGQxMjgwMTNhOTQ4ZmEzZjNhYyZjdD1n/ke1bCvarPN4xeLTr6S/giphy-downsized-large.gif)
