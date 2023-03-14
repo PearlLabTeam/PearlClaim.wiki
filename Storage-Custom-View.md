@@ -25,3 +25,34 @@ After generating the GUI preview, the subsequent step involves selecting the des
 
 # GUI Function
 The following step is crucial as it defines the underlying behavior of the GUI. It enables you to specify the actions to be performed upon certain clicks in the inventory. Upon clicking the 'GUI Function' button, a duplicate of the GUI preview will be displayed, but its content cannot be modified. Instead, clicking on it prompts the user to perform various actions.
+
+## Selecting a Function
+To assign a function to the selected button, simply left-click on it. This will open a new graphical user interface (GUI), where you will be prompted to select the desired type of action. 
+<br><br>
+
+_a menu similar to this one should be opened up next._
+![image](https://user-images.githubusercontent.com/125222015/224874096-0f2cb27b-a064-4f10-ae6d-10a801cf5d25.png)
+<br><br>
+## Types of Functions
+### Select Storage
+This is a function that enables you to choose which storage will open upon clicking the designated button. Activating this function will prompt a new GUI to appear, presenting the available storage options for the chosen claim preset.
+![image](https://user-images.githubusercontent.com/125222015/224875497-004fd2fc-1687-403a-bc7c-72fc3316903b.png)
+<br>
+### Claim GUI
+This function will redirect the user to their claim's GUI, providing a convenient means for users to return to the main menu without having to manually input the command again.
+### Close
+As its name suggests, selecting this option will simply close the currently open GUI.
+### None
+If you wish to detach a previously assigned function from this button, selecting this option will effectively remove any associated function.
+<br><br><br>
+## Edit DisplayName
+If you do not have access to an Item Editor plugin, don't worry - we have a solution! While we may not offer a comprehensive item editor system, we do provide the ability to make adjustments to the display name and lore. To access this system, simply hold Shift and Left-Click on the item you wish to modify. This will prompt the editor GUI to appear which, resembling something like the following:
+
+![image](https://user-images.githubusercontent.com/125222015/224887155-108c2d0d-d2fe-4e11-aeb2-03bb78b24b81.png)
+
+<br>
+**The first slot should show a copy of what the item currently looks like.**
+<br><br>
+### Changing the Display Name
+
+![change-display-name](https://imgur.com/q2K1jTp.gif)
