@@ -55,4 +55,4 @@ If you do not have access to an Item Editor plugin, don't worry - we have a solu
 <br><br>
 ### Changing the Display Name
 
-![change-display-name](https://imgur.com/q2K1jTp)
+![Imgur](https://imgur.com/q2K1jTp)
