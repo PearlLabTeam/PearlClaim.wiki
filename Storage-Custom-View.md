@@ -70,4 +70,5 @@ To remove a line from the item's lore, simply navigate through the line you want
 
 ### Edit Line
 To modify an existing line in the item's lore, simply navigate to the desired line by left-clicking to move upwards or right-clicking to move downwards. Once you have located the line you wish to edit, hold down the shift key and left-click to enter edit mode and make the desired changes.
+
 ![editLine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTBjMGE1NmQ4ZTdjNGFiZTdjMjQzNGQxMjgwMTNhOTQ4ZmEzZjNhYyZjdD1n/ke1bCvarPN4xeLTr6S/giphy-downsized-large.gif)
