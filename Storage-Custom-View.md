@@ -45,7 +45,7 @@ As its name suggests, selecting this option will simply close the currently open
 ### None
 If you wish to detach a previously assigned function from this button, selecting this option will effectively remove any associated function.
 <br><br><br>
-## Edit DisplayName
+## Edit the Display Item
 If you do not have access to an Item Editor plugin, don't worry - we have a solution! While we may not offer a comprehensive item editor system, we do provide the ability to make adjustments to the display name and lore. To access this system, simply hold Shift and Left-Click on the item you wish to modify. This will prompt the editor GUI to appear which, resembling something like the following:
 
 ![image](https://user-images.githubusercontent.com/125222015/224887155-108c2d0d-d2fe-4e11-aeb2-03bb78b24b81.png)
@@ -72,3 +72,6 @@ To remove a line from the item's lore, simply navigate through the line you want
 To modify an existing line in the item's lore, simply navigate to the desired line by left-clicking to move upwards or right-clicking to move downwards. Once you have located the line you wish to edit, hold down the shift key and left-click to enter edit mode and make the desired changes.
 
 ![editLine](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTBjMGE1NmQ4ZTdjNGFiZTdjMjQzNGQxMjgwMTNhOTQ4ZmEzZjNhYyZjdD1n/ke1bCvarPN4xeLTr6S/giphy-downsized-large.gif)
+<br><br>
+## Set Permission
+If you have assigned a function to a particular button, you can also assign a permission to it. This means that users will be required to possess the designated permission to execute the function. To assign a permission, simply right-click on the button, and a prompt will appear asking you to input the permission in the chat. It is important to note that certain plugins, such as CMI or Essentials, which manage chat, may recognize your permission as a link and potentially truncate it. Therefore, it is recommended to ensure that you have the appropriate permissions or OP status to circumvent this limitation.
