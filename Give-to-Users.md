@@ -7,7 +7,7 @@ _The first method is through the claim preset menu, which allows you to click th
 
 
 <br><br><br>
-# From a Command
+# With a Command
 _The second method of providing a claim preset to a player is by utilizing the command '/claim admin giveClaim'. This command allows you to specify a target player and a claim preset ID to provide them with a claim preset. The syntax for this command is as follows: '/claim admin giveClaim [target's name] [claim's ID]'. For example: '/claim admin giveClaim java4life vip_claim'._
 
 ![image](https://user-images.githubusercontent.com/125222015/226460167-0add88b6-ef13-426f-89b1-f2ee0fb94279.png)
