@@ -75,3 +75,7 @@ To modify an existing line in the item's lore, simply navigate to the desired li
 <br><br>
 ## Set Permission
 If you have assigned a function to a particular button, you can also assign a permission to it. This means that users will be required to possess the designated permission to execute the function. To assign a permission, simply right-click on the button, and a prompt will appear asking you to input the permission in the chat. It is important to note that certain plugins, such as CMI or Essentials, which manage chat, may recognize your permission as a link and potentially truncate it. Therefore, it is recommended to ensure that you have the appropriate permissions or OP status to circumvent this limitation.
+<br><br><br><br><br><br>
+
+# Copy New Storages
+Exercise caution when using the Copy New Storage button. This function copies any new storage created and adds it to a user's claim's storages, even if it does not already exist on the claim. To prevent users from retaining additional storages, this button should be set to false.
