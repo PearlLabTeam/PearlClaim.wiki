@@ -7,7 +7,7 @@ To enable or disable the upgradability of a claim, you can simply click on the "
 ![image](https://user-images.githubusercontent.com/125222015/226476420-0209540d-6441-434f-ae12-7536394db5d3.png)
 <br><br>
 
-# Setting Prices
+# Set the Prices
 To configure the prices for the upgrade radius of X, Y, and Z, simply click on the button labeled "Upgrade Prices." Upon clicking this button, a prompt will appear in the chat, requesting that you enter the desired prices for all the upgrade radius values. After typing in the price for the X radius, you will be prompted to enter the price for the Y radius, followed by the Z radius price. Once you have entered all three prices, the preset config menu will reopen, allowing for further customization of the preset settings.
 
 ![image](https://user-images.githubusercontent.com/125222015/226486454-763309ee-4614-41f0-989a-6ebe1985e52a.png)
@@ -17,7 +17,7 @@ _(In this example we used 15 for the x price, 20 for y price, and finally 25 for
 ![image](https://user-images.githubusercontent.com/125222015/226486561-b0976e1b-5dff-4646-ab45-696e2e3ab33c.png)
 
 
-# Setting the Limits
+# Set the Limits
 To establish the limitations for the X, Y, and Z radius of a claim, click on the button labeled "Max Upgrade Radius." After selecting this button, a prompt will appear in the chat, requesting that you input the desired whole number values for the X, Y, and Z radius limitations. It is important to note that negative values are not accepted. Once all values have been entered, the preset config menu will reappear, allowing for further customization of the claim settings.
 
 ![image](https://user-images.githubusercontent.com/125222015/226486853-b1dd32bb-0109-4744-93c6-84df79c1dd3d.png)
