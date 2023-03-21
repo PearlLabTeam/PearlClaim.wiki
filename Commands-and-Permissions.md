@@ -32,3 +32,28 @@
 | pearlclaim.claims.teleport        | Permission to teleport to your claims                | op      |
 | pearlclaim.claims.changename      | Permission to change your claim's display name       | op      |
 | pearlclaim.alert.expired          | Get notified when a claim expired                    | op      |
+
+# Commands
+
+
+| Command                                       | Description                                                                                                                      | Permission                 |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|----------------------------|
+| /claim                                        | Open the config menu of a claim if standing in one                                                                               | pearlclaim.use             |
+| /claim sethome                                | Set the teleportation point of your claim                                                                                        | pearlclaim.sethome         |
+| /claim create                                 | Create a claim from your stored claims (if any)                                                                                  | pearlclaim.create          |
+| /claim config                                 | Open the config menu of a claim if standing in one                                                                               | pearlclaim.config          |
+| /claim flags                                  | Open the flags GUI of the claim you're standing on                                                                               | pearlclaim.flags           |
+| /claim storage                                | Open the storages that you have available in your claim                                                                          | pearlclaim.storage         |
+| /claim delete                                 | Delete the claim you're standing on                                                                                              | pearlclaim.delete          |
+| /claim store                                  | Pick up and store the claim you're standing on                                                                                   | pearlclaim.store           |
+| /claim members < + / - > < player >           | Add or remove the given player into the claim you're standing on                                                                 | pearlclaim.modify.members  |
+| /claim role < member/admin >                  | Modify the member or admin roles from the claim you're standing on                                                               | pearlclaim.modify.roles    |
+| /claim linkstorage | Link your claim's storage to a block inside your claim | pearlclaim.linkstorage
+| /claim unlinstorage | Unlink your claim's storage if it is linked to a block | pearlclaim.linkstorage
+| /claim admin                                  | Open the Admin Configuration GUI                                                                                                 | pearlclaim.admin           |
+| /claim admin giveclaim < player > < claimID > | Give the target player the claim with the provided ID                                                                            | pearlclaim.admin           |
+| /claim admin import                           | Import the claims data from EpicProtections/Protection Stones (if you want us to add more plugins please let us know on discord) | pearlclaim.admin           |
+| /claim admin reload                           | Reload every file and configuration and recreate files that are missing                                                          | pearlclaim.admin           |
+| <br><br>                                      | |                            |
+| /claims list                                  | See a list of your created claims | pearclaim.claims.list      |
+| /claims tp <claim name>                       | Teleport to your claim with that name | pearlclaim.claims.teleport |
