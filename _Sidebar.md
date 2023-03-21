@@ -2,6 +2,8 @@
 
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
 
+『 [**Commands and Permissions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions) 』
+
 『 [**Admin Configuration**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration) 』
 >
 >  ➢ [**Selection
@@ -84,8 +86,5 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 >> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users#with-a-command)
 >
 >
-
-
-『 [**Commands and Permissions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions) 』
 <br>
 >
