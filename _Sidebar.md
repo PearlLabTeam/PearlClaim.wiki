@@ -45,14 +45,13 @@
 >>> ⟶ [**Storage Functions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#gui-function)
 >>>
 >>> ⟶ [**Storage Functions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#gui-function)
->>>> [**Selecting a Function**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#selecting-a-function)
+>>>> ⟼ [**Selecting a Function**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#selecting-a-function)
 >>>>
->>>> [**Types of Functions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#types-of-functions)
+>>>> ⟼ [**Types of Functions**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#types-of-functions)
 >>>>
->>>> [**Edit the Display Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit-the-display-item)
+>>>> ⟼ [**Edit the Display Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit-the-display-item)
 >>>>
->>> [**Set Permission**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#set-permission)
+>>> ⟶ [**Set Permission**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#set-permission)
 >>
->> [**Copy to Storage**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#copy-new-storages)
-> 
+>> ⇨ [**Copy to Storage**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#copy-new-storages)
 <br>
