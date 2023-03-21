@@ -1,10 +1,10 @@
 『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
 
-<br><br>
+
 
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
 
-<br><br>
+
 
 『 [**Admin Configuration**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration) 』
 > 
@@ -22,7 +22,6 @@
 > 
 >  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration#language-button-8)
 
-<br>
 
 『 [**Configuring a Claim Preset**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor) 』
 > 
@@ -40,7 +39,6 @@
 >>>
 >>> ⟶ [**Deleting a Storage**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage#deleting-a-storage)
 >
-> <br><br>
 >>
 >> ⇨ [**Storage Custom View**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View)
 >>> ⟶ [**Storage Size**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#set-the-size)
@@ -62,7 +60,6 @@
 >>
 >> ⇨ [**Copy to Storage**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#copy-new-storages)
 >>
-> <br><br>
 > ➢ [**Upgradable Config**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable)
 >> ⇨ [**Toggle Upgradable**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable#toggling-upgradable)
 >>
@@ -70,7 +67,6 @@
 >>
 >> ⇨ [**Set the Limits**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable#set-the-limits)
 >
-> <br><br>
 > ➢ [**Creation Material**](https://github.com/PearlLabTeam/PearlClaim/wiki/Creation-Material)
 >
 > ➢ [**Expiration Time**](https://github.com/PearlLabTeam/PearlClaim/wiki/Expiration-Time)
