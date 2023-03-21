@@ -1,10 +1,6 @@
 『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
 
-
-
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
-
-
 
 『 [**Admin Configuration**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration) 』
 > 
