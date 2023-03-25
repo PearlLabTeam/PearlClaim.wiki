@@ -1,8 +1,12 @@
 # ENGLISH VERSION
-_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar#SPANISH-VERSION)_
+_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/Inicio)_
 <br><br>
 
+
+
 『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
+
+『 [**User Guide**](https://github.com/PearlLabTeam/PearlClaim/wiki/UserGuide) 』
 
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
 
@@ -26,7 +30,9 @@ Editor**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration#cl
 >  ➢ [**Black List
 Worlds**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration#black-listed-worlds-button-6)
 >
->  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration#language-button-8)
+>  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration#language-button-8) 
+> 
+>  ➢ [**Claiming Server Structures**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claiming-Structures)
 
 
 『 [**Configuring a Claim Preset**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor) 』
@@ -93,6 +99,8 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 # SPANISH VERSION
 『 [**Inicio**](https://github.com/PearlLabTeam/PearlClaim/wiki/Inicio) 』
 
+『 [**Guía del Usuario**](https://github.com/PearlLabTeam/PearlClaim/wiki/UserGuide) 』
+
 『 [**Instalación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Instalaci%C3%B3n) 』
 
 『 [**Comandos y Permisos**](https://github.com/PearlLabTeam/PearlClaim/wiki/Comandos-y-Permisos) 』
@@ -115,7 +123,9 @@ Preestablecido**](https://github.com/PearlLabTeam/PearlClaim/wiki/Configuraci%C3
 >  ➢ [**Mundos en
 Lista-Negra**](https://github.com/PearlLabTeam/PearlClaim/wiki/Configuraci%C3%B3n-de-Administradores#mundos-en-lista-negra-boton-6)
 >
->  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Configuraci%C3%B3n-de-Administradores#cambiar-de-lenguaje-boton-7)
+>  ➢ [**Cambiar el Lenguaje**](https://github.com/PearlLabTeam/PearlClaim/wiki/Configuraci%C3%B3n-de-Administradores#cambiar-de-lenguaje-boton-7)
+> 
+> ➢ [**Reclamando Estructuras del Servidor**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claiming-Structures)
 
 
 『 [**Terrenos Preestablecido Configuración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Editor-de-Terreno-Preestablecido) 』
