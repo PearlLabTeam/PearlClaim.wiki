@@ -93,7 +93,7 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 # SPANISH VERSION
 『 [**Inicio**](https://github.com/PearlLabTeam/PearlClaim/wiki_es) 』
 
-『 [**Instalación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation_es) 』
+『 [**Instalación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Instalación) 』
 
 『 [**Comandos y Permisos**](https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions_es) 』
 
