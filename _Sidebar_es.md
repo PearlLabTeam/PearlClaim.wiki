@@ -1,8 +1,8 @@
 # ENGLISH VERSION
-_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar#SPANISH-VERSION)_
+_for a spanish version look [here]()_
 <br><br>
 
-『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
+『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar.md#SPANISH-VERSION) 』
 
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
 
@@ -91,91 +91,91 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 
 <br><br>
 # SPANISH VERSION
-『 [**Inicio**](https://github.com/PearlLabTeam/PearlClaim/wiki_es) 』
+『 [**Inicio**](https://github.com/PearlLabTeam/PearlClaim/wiki-es) 』
 
-『 [**Instalación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation_es) 』
+『 [**Instalación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation-es) 』
 
-『 [**Comandos y Permisos**](https://github.com/PearlLabTeam/PearlClaim/wiki/Comandos-y-Permisos) 』
+『 [**Comandos y Permisos**](https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions-es) 』
 
-『 [**Configuración de Administradores**](https://github.com/PearlLabTeam/PearlClaim/wiki/Configuración-de-Administradores) 』
+『 [**Configuración de Administradores**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es) 』
 >
 >  ➢ [**Selección de
-Descripción**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#selection-outline-button-1)
+Descripción**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#Selección-de-Descripción-boton-1)
 >
->  ➢ [**Terreno Predeterminado**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#default-claims-button-2)
+>  ➢ [**Terreno Predeterminado**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#Terreno-Predeterminado-button-2)
 >
 >  ➢ [**WorldGuard
-Compatibilidad**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#respect-worldguard-button-3)
+Compatibilidad**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#WorldGuard-Compatibilidad-button-3)
 >
->  ➢ [**Almacenamiento de Terreno**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#claim-storage-button-4)
+>  ➢ [**Almacenamiento de Terreno**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#Almacenamiento-de-Terreno-button-4)
 >
 >  ➢ [**Editor de Terreno
-Preestablecido**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#claims-preset-editor-button-5)
+Preestablecido**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#Editor-de-Terreno-Preestablecido-button-5)
 >
 >  ➢ [**Mundos en
-Lista-Negra**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#black-listed-worlds-button-6)
+Lista-Negra**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#Mundos-en-Lista-Negra-button-6)
 >
->  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration_es#language-button-8)
+>  ➢ [**Changing the Language**](https://github.com/PearlLabTeam/PearlClaim/wiki/Admin-Configuration-es#lCambiar-de-Lenguaje-button-8)
 
 
-『 [**Terrenos Preestablecido Configuración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor_es) 』
+『 [**Terrenos Preestablecido Configuración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor-es) 』
 >
 > ➢ [**Crear una nueva
-Predefinición**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor_es#creating-a-new-preset)
+Predefinición**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor-es#creating-a-new-preset)
 >
 > ➢ [**Configuración de Terreno
-Preestablecido**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor_es#configuring-a-claim-preset)
+Preestablecido**](https://github.com/PearlLabTeam/PearlClaim/wiki/Claims-Preset-Editor-es#configuring-a-claim-preset)
 >
->> ⇨ [**Terreno Predeterminado**](https://github.com/PearlLabTeam/PearlClaim/wiki/Default-Claim_es)
+>> ⇨ [**Terreno Predeterminado**](https://github.com/PearlLabTeam/PearlClaim/wiki/Default-Claim-es)
 >>
->> ⇨ [**Modificar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage_es)
+>> ⇨ [**Modificar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage-es)
 >>
->>> ⟶ [**Creación de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage_es#creating-a-storage)
+>>> ⟶ [**Creación de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage-es#creating-a-storage)
 >>>
 >>> ⟶ [**Contenido Predeterminado
-de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage_es#modifying-storage-default-content)
+de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage-es#modifying-storage-default-content)
 >>>
->>> ⟶ [**Eliminar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage_es#deleting-a-storage)
+>>> ⟶ [**Eliminar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Modify-Storage-es#deleting-a-storage)
 >
 >>
->> ⇨ [**Almacenamiento Vista Personalizada**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es)
->>> ⟶ [**Storage Size**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#set-the-size)
+>> ⇨ [**Almacenamiento Vista Personalizada**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es)
+>>> ⟶ [**Storage Size**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#set-the-size)
 >>>
->>> ⟶ [**Título de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#set-title)
+>>> ⟶ [**Título de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#set-title)
 >>>
->>> ⟶ [**Almacenamiento Vista Previa**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#gui-preview)
+>>> ⟶ [**Almacenamiento Vista Previa**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#gui-preview)
 >>>
->>> ⟶ [**Función de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#gui-function)
+>>> ⟶ [**Función de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#gui-function)
 >>>
->>> ⟶ [**Función de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#gui-function)
+>>> ⟶ [**Función de Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#gui-function)
 >>>> ⟼ [**Selección de
-Función**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#selecting-a-function)
+Función**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#selecting-a-function)
 >>>>
->>>> ⟼ [**Tipos de Función**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#types-of-functions)
+>>>> ⟼ [**Tipos de Función**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#types-of-functions)
 >>>>
->>>> ⟼ [**Editar el Display Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#edit-the-display-item)
+>>>> ⟼ [**Editar el Display Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#edit-the-display-item)
 >>>>
->>> ⟶ [**Establecer Permiso**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#set-permission)
+>>> ⟶ [**Establecer Permiso**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#set-permission)
 >>
->> ⇨ [**Copiar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View_es#copy-new-storages)
+>> ⇨ [**Copiar Almacenamiento**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View-es#copy-new-storages)
 >>
-> ➢ [**Mejorable Configuración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable_es)
->> ⇨ [**Cambiar Opción de Mejora**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable_es#toggling-upgradable)
+> ➢ [**Mejorable Configuración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable-es)
+>> ⇨ [**Cambiar Opción de Mejora**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable-es#toggling-upgradable)
 >>
->> ⇨ [**Establecer Precio**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable_es#set-the-prices)
+>> ⇨ [**Establecer Precio**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable-es#set-the-prices)
 >>
->> ⇨ [**Establecer Límites**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable_es#set-the-limits)
+>> ⇨ [**Establecer Límites**](https://github.com/PearlLabTeam/PearlClaim/wiki/Toggle-Upgradable-es#set-the-limits)
 >
-> ➢ [**Material de Creación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Creation-Material_es)
+> ➢ [**Material de Creación**](https://github.com/PearlLabTeam/PearlClaim/wiki/Creation-Material-es)
 >
-> ➢ [**Tiempo de Expiración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Expiration-Time_es)
+> ➢ [**Tiempo de Expiración**](https://github.com/PearlLabTeam/PearlClaim/wiki/Expiration-Time-es)
 >
-> ➢ [**Renombrar**](https://github.com/PearlLabTeam/PearlClaim/wiki/Rename_es)
+> ➢ [**Renombrar**](https://github.com/PearlLabTeam/PearlClaim/wiki/Rename-es)
 >
-> ➢ [**Dar a los Usuarios**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users_es)
->> ⇨ [**De un Menú**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users_es#from-a-gui)
+> ➢ [**Dar a los Usuarios**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users-es)
+>> ⇨ [**De un Menú**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users-es#from-a-gui)
 >>
->> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users_es#with-a-command)
+>> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users-es#with-a-command)
 >
 >
 <br>
