@@ -1,8 +1,8 @@
 # ENGLISH VERSION
-_for a spanish version look [here]()_
+_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar#SPANISH-VERSION)_
 <br><br>
 
-『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar.md#SPANISH-VERSION) 』
+『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
 
 『 [**Installation**](https://github.com/PearlLabTeam/PearlClaim/wiki/Installation) 』
 
