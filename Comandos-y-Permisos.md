@@ -1,4 +1,4 @@
-# Full Permissions List
+# Lista Completa de Permisos
 <br>
 
 | Permisos                          | Descripción                                                     | Default |
@@ -33,7 +33,7 @@
 | pearlclaim.claims.changename      | Permiso para modificar su nombre de terreno                     | op      |
 | pearlclaim.alert.expired          | Recibir notificación cuando el terreno expire                   | op      |
 
-# Commands
+# Commandos
 
 
 | Comando                                       | Descripción                                                                                                                      | Permiso                    |
