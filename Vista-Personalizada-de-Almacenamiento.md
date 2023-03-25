@@ -54,7 +54,7 @@ Si no tienes algún plugin para editar items, ¡no te preocupes!, tenemos la sol
 **El primer espacio debería mostrar una copia de cómo se ve actualmente el objeto.**
 <br><br>
 
-### Changing the Display Name
+### Cambiar el Nombre
 
 ![Imgur](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGZkZWEyMzlmY2M4N2M1MjRjMmNiMzVhM2YxNzBiNTNkNWZlZTJmYiZjdD1n/pK00vcw8jEmoTPcQHG/giphy-downsized-large.gif)
 
