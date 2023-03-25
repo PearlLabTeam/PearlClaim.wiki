@@ -1,5 +1,5 @@
 # ENGLISH VERSION
-_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/_Sidebar#SPANISH-VERSION)_
+_for a spanish version look [here](https://github.com/PearlLabTeam/PearlClaim/wiki/Inicio)_
 <br><br>
 
 『 [**Getting Started**](https://github.com/PearlLabTeam/PearlClaim/wiki) 』
