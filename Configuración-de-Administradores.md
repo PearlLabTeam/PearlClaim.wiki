@@ -56,7 +56,7 @@ El botón llamado **"Claims Preset Editor"** / **"Editor de Terrenos Preestablec
 El botón llamado **"Black Listed Worlds"** / **"Mundos en Lista Negra"**, es sencillamente una función que le permite decidir en qué mundos están permitidos o no, los terrenos por PearlClaim. Esta opción es útil para evitar creaciones en mundos como el Spawn, o el Lobby. Para obtener información más detallada, visite una sección dedicada en nuestra wiki [Black Listed Worlds](). 
 <br><br><br>
 
-# Changing the Language _(boton 7)_
+# Cambiar de Lenguaje _(boton 7)_
 ![image](https://user-images.githubusercontent.com/125222015/221481703-6cfc9518-99d1-4b21-b1c2-5b02c26c426a.png)
 ![image](https://user-images.githubusercontent.com/125222015/221481828-7b7317a9-7763-4e26-9c27-2c19134a21b3.png)
 
