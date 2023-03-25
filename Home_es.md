@@ -1,0 +1,7 @@
+<img src="https://github.com/PearlLabTeam/PearlClaim/blob/main/images/smallers-logo.png" width=600 height=500>
+
+*¡Bienvenido a la Wiki de PearlLab! Aquí encontrarás información completa de cómo configurar e instalar nuestro plugin, así como acceso a archivos relevantes y uso de la API. Antes de todo, querríamos brindar una visión general de lo que es PearlClaim. PearlClaim es un plugin de Spigot, desarrollado por PearlLab, diseñado para agregar la funcionalidad de terrenos a servidores de Minecraft. Contamos con una amplia gama de funcionalidades avanzadas, incluyendo editores en el juego para eliminar la necesidad de modificar archivos, PearlClaim te permite personalizar tus terrenos, incluyendo el tamaño, mochilas, costo de mejora, límites de mejora, y más. Constantemente nos esforzamos por mejorar nuestro plugin y recibimos todo tipo de comentarios y críticas. ¡Si tienes alguna sugerencia o comentario, no dudes en contactarnos en nuestro servidor de Discord!*
+<br><br><br>
+## Important Note
+
+_**Recomendamos leer atentamente esta guía, para comprender por completo el plugin y usarlo de la mejor forma posible. Disfrutando de todo lo que puede ofrecer. Si tiene alguna duda o problema sobre algo que no hayamos cubierto en esta wiki, no dude en contactarnos vía Discord [Discord Server](discord.pearllab.team), lugar donde estaremos felices de atender sus inquietudes.**_
