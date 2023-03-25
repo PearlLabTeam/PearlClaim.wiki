@@ -3,13 +3,13 @@ Esta sección tiene una gran importancia para comprender el proceso de creación
 Nuestra guía paso a paso le proporcionará una descripción general completa del proceso y le permitirá crear ajustes preestablecidos de terreno sin esfuerzo. Es importante que entienda el procedimiento, para evitar problemas en un futuro y poder disfrutar fluidamente de la característica.
 <br><br>
 
-**_MAIN VIEW OF CLAIM PRESETS GUI_**
+**_VISTA PRINCIPAL DE LA GUI_**
 
 ![image](https://user-images.githubusercontent.com/125222015/221756141-12069f8b-712c-43a8-a3ae-6146f669d514.png)
 
 ***
 <br><br><br><br><br>
-# Creating a New Preset
+# Creando un nuevo Preset
 PearlClaim proporciona un ajuste preestablecido predeterminado llamado defaultClaim que se puede modificar o crear según sea necesario. Sin embargo, es importante tener en cuenta que no se pueden crear terrenos duplicadas con el mismo identificador, y los terrenos no pueden contener espacios, solo letras, números y símbolos. Crear un nuevo terreno es fácil y se puede hacer haciendo click en el botón  Create a Preset / Crear una Preajuste en la parte inferior del Menú. Le pedirá un identificador único para identificar el ajuste preestablecido, que debería tener este aspecto.
 
 ![image](https://user-images.githubusercontent.com/125222015/221757630-0ac213ed-76de-493a-9b96-81cb947a259d.png)
@@ -22,6 +22,6 @@ Para proporcionar un ejemplo concreto, hemos preparado un conjunto de terrenos l
 ***
 <br><br><br><br><br>
 
-# Configuring a Claim Preset 
+# Configuración de un Preset 
 ![image](https://user-images.githubusercontent.com/125222015/221761300-d1da7037-81ed-4319-a7d1-6e1018a9e2a7.png)
 _**Dado los numerosos elementos presentes en este Menú, hemos optado por evitar amontonarlos en una sola página. En cambio, hemos adoptado el enfoque de crear una página dedicada para cada elemento individual. Encima de este texto, puede observar una vista previa del menú en cuestión. Puede encontrar estas categorías en el lado derecho de esta página bajo "Claim Preset Editor" / "Editor de preajustes de Terreno".**_
