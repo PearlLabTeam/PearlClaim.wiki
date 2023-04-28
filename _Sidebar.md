@@ -94,6 +94,9 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 >> ⇨ [**From a GUI**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users#from-a-gui)
 >>
 >> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users#with-a-command)
+> 
+> ➢ [**Default Files**](https://github.com/PearlLabTeam/PearlClaim/wiki/Default-Files)
+> ➢ [**Placeholders**](https://github.com/PearlLabTeam/PearlClaim/wiki/Placeholders)
 
 <br><br>
 # SPANISH VERSION
@@ -186,5 +189,8 @@ Función**](https://github.com/PearlLabTeam/PearlClaim/wiki/Vista-Personalizada-
 >>
 >> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Dar-a-los-Usuarios#con-un-comando)
 >
+> ➢ [**Archivos Predeterminados**](https://github.com/PearlLabTeam/PearlClaim/wiki/Default-Files)
+> 
+> ➢ [**Placeholders**](https://github.com/PearlLabTeam/PearlClaim/wiki/Placeholders)
 >
 <br>
