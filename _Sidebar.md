@@ -96,6 +96,7 @@ Item**](https://github.com/PearlLabTeam/PearlClaim/wiki/Storage-Custom-View#edit
 >> ⇨ [**With a Command**](https://github.com/PearlLabTeam/PearlClaim/wiki/Give-to-Users#with-a-command)
 > 
 > ➢ [**Default Files**](https://github.com/PearlLabTeam/PearlClaim/wiki/Default-Files)
+> 
 > ➢ [**Placeholders**](https://github.com/PearlLabTeam/PearlClaim/wiki/Placeholders)
 
 <br><br>
