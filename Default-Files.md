@@ -1,3 +1,42 @@
+## Colors Guide
+
+If you want to use gradients or hex colors in any of your messages, below you will see a quick guide on how to do this.
+
+_**Hex Color**_
+
+**Format:** <#hexColor>Message 
+
+**Example:** <#f067cb>This is a message.
+
+**Result:** 
+
+![image](https://user-images.githubusercontent.com/125222015/236366292-c2e98bf3-348e-4142-b6e3-dcc6a6f4b1b9.png)
+
+
+**_Gradient Format_**
+
+**Format:** {#startColor>}Message{#endColor<}
+
+_There is also other tags that you can include at the **BEGINNING**_
+ of the message to format it. You can use 
+
+- ```<bold>``` for a bold message
+- ```<italic>``` for an italic message
+- ```<underline>``` for an underline message
+- ```strikethrough``` for a strikethrough message
+- ```<obfuscated>``` for an obfuscated message
+
+**Example:** {#f067cb>}<bold><underline>This is another example message!{#21cbff<}
+
+**Result:** 
+
+![image](https://user-images.githubusercontent.com/125222015/236367196-f7ea8574-2600-4149-a3f6-b8e77bd7753c.png)
+
+
+<br><br><br>
+
+
+
 # Language Files
 
 These files are located in the `plugins/PearlClaim/language` folder. At the moment, only English and spanish are
