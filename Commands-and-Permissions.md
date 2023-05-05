@@ -62,3 +62,47 @@
 | <br><br>                                      |                                                                                                                                  |                            |
 | /claims list                                  | See a list of your created claims                                                                                                | pearclaim.claims.list      |
 | /claims tp <claim name>                       | Teleport to your claim with that name                                                                                            | pearlclaim.claims.teleport |
+
+
+<br><br>
+### Pre-Made English help message:
+```yaml
+&e----------------------------------------
+&6/claim &7- &eMain command for this plugin
+&6/claim create &7- &eCreate a claim if you have any stored
+&6/claim config &7- &eEdit the claim you're standing on.
+&6/claim flags &7- &eEdit the claim's flags
+&6/claim storage &7- &eOpen your claim's storage if any.
+&6/claim delete &7- &eDelete the claim you're standing on
+ &6/claim store &7- &ePick up and store the claim you're standing on.
+&6/claim members &8< + / - > <player> &7- &eAdd/Remove a player from your claim
+&6/claim role &8<member/admin> &7- &eModify the permissions of the role member/admin of your claim
+&6/claim linkStorage/unlinkstorage &7- &eLink/Unlink your claim's storage to a block.
+&6/claim admin cleanupQueue &7- &eSee a list of claims that are on the cleanup queue
+&6/claim admin &7- &eOpen the configuration menu
+&6/claim admin giveclaim &8<player> <claimID> &7- &eGive a player a certain claim.
+&6/claim admin import &7- &eImport Claims from &bEpicProtections/ProtectionStones
+&6/claim admin reload &7- &eReload this plugin
+&e----------------------------------------
+```
+### Pre-Made Spanish help message:
+
+```yaml
+&e----------------------------------------
+&6/claim &7- &eComando principal del Plugin
+&6/claim create &7- &eReclama un Terreno si tienes alguno guardada
+&6/claim config &7- &eEdita el Terreno en el que estás parado.
+&6/claim flags &7- &eEdita las flags del Terreno
+&6/claim storage &7- &eAbre el almacenamiento de tu Terreno, si tienes alguno.
+&6/claim delete &7- &eElimina el Terreno en el que estás parado
+&6/claim store &7- &eRecoge y Guarda, el Terreno en el cual estás parado
+&6/claim members &8<+/-> <jugador> &7- &eAgrega/Elimina a usuarios de tu Terreno
+&6/claim role &8<member/admin> &7- &eModifica los permisos del rol Miembro/Admin de tu Terreno
+&6/claim linkStorage/unlinkstorage &7- &eConecta/Deconecta el almacenamiento de tu terreno a un bloque
+&6/claim admin cleanupQueue &7- &eMira una lista de terrenos que estan en la lista para borrar
+&6/claim admin &7- &eAbrir el Menú de Configuración
+&6/claim admin giveClaim &8<jugador> <claimID> &7- &eDa a un jugador cierto Terreno.
+&6/claim admin import &7- &eImporta Terrenos(Protecciones) de &bEpicProtections/ProtectionStones
+&6/claim admin reload &7- &eRe-Carga el plugin
+&e----------------------------------------
+```
