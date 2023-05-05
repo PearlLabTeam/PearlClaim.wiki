@@ -26,11 +26,11 @@ _There is also other tags that you can include at the **BEGINNING**_
 - ```strikethrough``` for a strikethrough message
 - ```<obfuscated>``` for an obfuscated message
 
-**Example:** {#f067cb>}<bold><underline>This is another example message!{#21cbff<}
+**Example:** ``` {#f067cb>}<bold><underline>This is another example message!{#21cbff<}```
 
 **Result:** 
 
-![image](https://user-images.githubusercontent.com/125222015/236367196-f7ea8574-2600-4149-a3f6-b8e77bd7753c.png)
+![image](https://user-images.githubusercontent.com/125222015/236367935-b6eaad38-a385-40f5-a4bc-23fe71e8a403.png)
 
 
 <br><br><br>
