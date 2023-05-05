@@ -35,6 +35,7 @@ If you want to translate PearlClaim into your language, please contact us on [Di
 # - %pearlclaim_claims_owned% - Get the maximum amount of claims you own
 # - %pearlclaim_claims_limit% - Get your role in the claim
 #---------------------------------------------------------------------------------------------------------------#
+cannot-use-command: "&cYou can't use commands at the moment. Please finish the process you're doing first."
 no-claim-with-id: "&cNo claim with the id %id% exists"
 no-perm: "&cYou don't have permission to do this! (&7%permission%&c)"
 owner-has-no-perm: "&e%pearlclaim_claim_owner% &chas no permission to do this."
@@ -66,8 +67,15 @@ cannot-do-this-in-claim: "&cYou can't do this here as it is claimed by %pearlcla
 cannot-do-this-in-structure: "&cYou can't do this here as it is inside a structure that has been claimed by the server."
 not-a-block: "&cThe item type must be a block."
 max-claims-reached: "&cYou have reached the maximum amount of claims you can have. (&7%max%&c)"
+# IF YOU DON"T WANT TO SEND ANY OF THE ENTRANCE/EXIT MESSAGES, JUST LEAVE THEM EMPTY
 enter-claim: "&6Entering &f%pearlclaim_claim_owner%'s &6claim with ID &f%pearlclaim_claim_id%"
+enter-claim-title: "&e&lEntering Claim"
+enter-claim-subtitle: ""
+enter-claim-actionbar: "&bClaim &e%pearlclaim_claim_id%"
 exit-claim: "&cExiting &7%pearlclaim_claim_owner%'s &cclaim with ID &7%pearlclaim_claim_id%"
+exit-claim-title: "&e&lExiting Claim"
+exit-claim-subtitle: ""
+exit-claim-actionbar: "&bClaim &e%pearlclaim_claim_id%"
 low-role: "&cYour role in this claim is not enough to do this."
 added-claim-to-player: "&aSuccessfully added claim &e%id% &ato player &e%target%. &aHe will see this claim with the id &e%newid%"
 savedclaim-not-found: "&cThe saved claim with the ID &b%id% &ccouldn't be found."
@@ -115,6 +123,11 @@ claim-members-cmd-invalid-usage: "&cInvalid usage of the subcommand members. The
 claim-role-cmd-invalid-usage: "&cInvalid usage of the subCommand &7role &6(&8/claim role member/admin&6)"
 claim-giveclaim-cmd-invalid-usage: "&cInvalid usage of the subCommand &7giveClaim &6(&8/claim giveClaim <player> <claimID>&6 <virtual/physical>"
 plugin-reloaded: "&bPearl&eClaim &awas successfully reloaded."
+help-message:
+  - "&e----------------------------------------"
+  - "&7Please refer to the &bPearl&eClaim &7wiki for more information at 
+  &8https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions"
+  - "&e----------------------------------------"
 ```
 
 <br><br>
@@ -151,6 +164,7 @@ ___
 # - %pearlclaim_claims_owned% - Obtener la cantidad máxima de terrenos que posee
 # - %pearlclaim_claims_limit% - Obtener el limite de terrenos que puede tener
 #---------------------------------------------------------------------------------------------------------------#
+cannot-use-command: "&cNo puedes usar comandos en este momento. Por favor, termina el proceso que estás haciendo primero."
 no-claim-with-id: "&cNo claim with the id %id% exists"
 no-perm: "&c¡No tienes permisos para hacer esto! (&7%permission%&c)"
 owner-has-no-perm: "&b%owner% &cno tiene permisos para hacer esto."
@@ -182,8 +196,17 @@ cannot-do-this-in-claim: "&cNo puedes hacer esto aquí, ya pertenece a %owner%"
 cannot-do-this-in-structure: "&cNo puedes hacer esto aquí, ya que está dentro de una estructura que ha sido reclamada por el servidor."
 not-a-block: "&cEl tipo de objeto debe ser un bloque."
 max-claims-reached: "&cHas alcanzado el máximo de terrenos que puedes tener. (&7%max%&c)"
+# SI NO QUIERES QUE SE MUESTRE LOS MENSAJES DE ENTRADA/SALIDA DEJA LOS SIGUIENTES MENSAJES VACIOS
 enter-claim: "&6Entrando al terreno de &f%owner%'s &6de ID: &f%id%"
+enter-claim-title: "&b&lENTRANDO"
+enter-claim-subtitle: "&b&l%owner%'s &6de ID: &f%id%"
+enter-claim-bossbar: "&b&l%owner%'s &6de ID: &f%id%"
+enter-claim-actionbar: "&b&l%owner%'s &6de ID: &f%id%"
 exit-claim: "&cSaliendo del terreno de &7%owner%'s &cde ID: &7%id%"
+exit-claim-title: "&b&lSALIENDO"
+exit-claim-subtitle: "&b&l%owner%'s &6de ID: &f%id%"
+exit-claim-bossbar: "&b&l%owner%'s &6de ID: &f%id%"
+exit-claim-actionbar: "&b&l%owner%'s &6de ID: &f%id%"
 low-role: "&cTu posición de jerarquía en este terreno no es suficiente para esta acción."
 added-claim-to-player: "&aSe ha añadido correctamente el terreno de ID &b%id% &aal jugador &b%target%. &aEl jugador verá el terreno con la ID: &b%newid%"
 savedclaim-not-found: "&cNo se ha encontrado el terreno almacenado con la ID: &b%id%&c."
@@ -227,6 +250,11 @@ not-block: "&cParece que no estás mirando ningún bloque."
 claim-role-cmd-invalid-usage: "&cUso inválido del subcomando &7role &6(&8/claim role member/admin&6)"
 claim-giveclaim-cmd-invalid-usage: "&cUso inválido del subcomando &7giveClaim &6(&8/claim giveClaim <jugador> <terrenoID>&6 <virtual/physical>"
 plugin-reloaded: "&bPearl&bClaim &ase ha re-establecido correctamente."
+help-message:
+  - "&e----------------------------------------"
+  - "&7Por favor, visita el &bPearl&eClaim &7wiki para obtener más información en 
+  &8https://github.com/PearlLabTeam/PearlClaim/wiki/Commands-and-Permissions"
+  - "&e----------------------------------------"
 ```
 
 <br><br>
