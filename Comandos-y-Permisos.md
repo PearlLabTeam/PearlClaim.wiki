@@ -38,6 +38,8 @@
 | pearlclaim.cooldown.create.*         | Sin límite en el tiempo de espera para la creación de reclamos           | op      |
 | pearlclaim.cooldown.remove.<integer> | Establece un tiempo de espera para eliminar/guardar un reclamo           | op      |
 | pearlclaim.cooldown.remove.*         | Sin límite en el tiempo de espera para eliminar reclamos                 | op      |
+| pearlclaim.show                      | Permite a un jugador ver el border de su terreno.                        | op      |
+| pearlclaim.show.{numero}             | El tiempo en segundos para mostrar el borde del terreno                  | op      |
 
 # Commandos
 
@@ -62,3 +64,4 @@
 | <br><br>                                     |                                                                                                                                |                            |
 | /claims list                                 | Ve una lista de tus terrenos                                                                                                   | pearclaim.claims.list      |
 | /claims tp <nombre de terreno>               | Teletransporte al terreno con tal nombre                                                                                       | pearlclaim.claims.teleport |
+| /claim show                         | Ver los bordes de tu terreno.                                                                                    | pearlclaim.show            |
