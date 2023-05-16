@@ -38,6 +38,8 @@
 | pearlclaim.cooldown.create.*         | No limit on claim creation cooldown                  | op      |
 | pearlclaim.cooldown.remove.<integer> | Set a cooldown for deleting/storing a claim          | op      |
 | pearlclaim.cooldown.remove.*         | No limit on claim removal cooldown                   | op      |
+| pearlclaim.show                      | Allow a player to see their claim's border                        | op      |
+| pearlclaim.show.{integer}            | Time in seconds to see the claim's border for                  | op      |
 
 # Commands
 
@@ -62,6 +64,7 @@
 | <br><br>                                      |                                                                                                                                  |                            |
 | /claims list                                  | See a list of your created claims                                                                                                | pearclaim.claims.list      |
 | /claims tp <claim name>                       | Teleport to your claim with that name                                                                                            | pearlclaim.claims.teleport |
+| /claim show                         | Show the border of your claim                                                                                 | pearlclaim.show            |
 
 
 <br><br>
